@@ -26,9 +26,3 @@ Asetus                           | Arvo (bool, text, string-array)
 Pysäkillä näkyvien bussien määrä | string-array
 Haettavien pysäkkien max-määrä   | string-array
 
-
-tunnus        | salasana
----           | ---
-zx123         | qmF:L}h3wR2n - ei käytössä
-4yu97         |  h3zwf
-
