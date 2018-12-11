@@ -2,8 +2,8 @@ Welcome to the mobiilisofta wiki!
 
 Luokka                      |Kuka          |Tila
 --------------------------- |------------ |------------
-AlertCardAdapter            |Heino        | timeout puuttuu
-AlertsActivity              |Heino
+AlertCardAdapter            |Heino        |
+AlertsActivity              |Heino.       | timeout puuttuu
 AppCompatPreferenceActivity | ei kosketa
 FavouritesFragment          | Uusi-Rasi
 FetchDataSingleton          | Viitaniemi
